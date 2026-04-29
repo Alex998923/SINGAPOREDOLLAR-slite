@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Сингапурский доллар</title>
+</head>
+<body style="text-align:center; font-family:Arial; background:#0f2027; color:white;">
+    <h1>Сингапурский доллар 💵</h1>
+    <p>Официальная валюта Сингапура</p>
+    
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4d/Singapore_dollar_notes.jpg" width="400">
+    
+</body>
+</html>
